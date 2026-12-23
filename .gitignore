@@ -1,0 +1,8 @@
+# Snapshots, configs and reports describe real systems: keep them out of this folder
+work/
+reports/
+*.pdf
+*.csv
+*token*
+__pycache__/
+.DS_Store
